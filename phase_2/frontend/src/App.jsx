@@ -13,6 +13,7 @@ import getGeolocation from './utils/geolocation'
 import './App.css'
 
 
+
 function Snot () {
 
     const [locais, setLocais] = useState ([])
@@ -31,7 +32,7 @@ function Snot () {
     
     const [medicoes, setMedicoes] = useState ({})
 
-    useEffect (() => {getLocais ({setLocais})}, [])
+    useEffect (() => {getLocais ({setLocais})}, []) //Permite correr logo
 
     /*
     O código abaixo é equivalente a isto em Python
@@ -43,7 +44,7 @@ function Snot () {
         local => local.id === local_selected
     )
 
-
+    // ################
     // APÓS CLICAR EM LOCAIS - APARECE EDIFICIOS
     async function Edificios (event) {
         
@@ -74,6 +75,7 @@ function Snot () {
         }
     }
 
+    // ############################
     // APÓS CLICAR EM EDIFICIO - APARECE SALAS
     async function Salas (event) {
 
@@ -99,6 +101,7 @@ function Snot () {
         }
     }
 
+    // #########################
     // APÓS CLICAR EM SALAS - APARECE QUADROS
     async function Quadros (event) {
         
@@ -119,7 +122,7 @@ function Snot () {
         }
     }
 
-
+    // ##############################
     // APÓS CLICAR EM QUADROS - APARECE DISPOSITIVOS em tabela
     async function Dispo (event) {
         
@@ -142,7 +145,7 @@ function Snot () {
         }
     }
 
-
+    // #####################################
     // AO ESCREVER OS VALORES DE CORRENTE E TENSÃO É PRECISO GUARDAR OS MESMOS
     async function dispo_values (dispo_id, campo, valor) {
         

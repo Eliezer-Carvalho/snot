@@ -59,55 +59,43 @@
 | /local/edificio/sala/quadro/{idQuadro}/dispositivos | Consoante o <b>Quadro</b> enviado pelo frontend, retorna os <b>Dispositivos</b> existentes nesse <b>Quadro</b> | GET |
 | /local/edificio/sala/quadro/dispositivo/medicoes | Quando o utilizador insere os dados de medições, envia para a tabela <b>Medições</b>| POST |   
 
+<h4> Dependências </h4>
+
+```json
+[
+    "fastapi>=0.165.0",
+    "fastapi-mail>=1.6.8",
+    "psycopg[binary]>=3.3.9",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.34",
+    "uvicorn>=0.55.0",
+]
+```
+
+
+<h2> frontend </h2>
+
+```txt
+|
+├── src/
+|   ├── api/ -> Código para consumir a API's.
+|       ├── locais.js
+|       ├── edificios.js
+|       ├── salas.js
+|       ├── quadros.js
+|       ├── dispositivo.js
+|       ├── medicoes.js
+|
+|   ├── utils/
+|   ├── App.css
+|   ├── App.jsx
+|   ├── main.jsx
+|       
+```
 
 
 
 
 
 
-
-Perceber se salas pode ser <b>UNIQUE</b> porque podem haver salas com o mesmo nome em diferentes locais.
-
-
-
-
-
-/locais
-
-{
-"id":"888e5794-d8e6-489d-8270-e4d0208e476f",
-    "local":"Agualva-Cacém",
-    "linha":"Linha do Sul"}
-
-
-
-/local/888e5794-d8e6-489d-8270-e4d0208e476f/edificios
-
-{
-"id":"2de4a481-765b-4eab-ae38-98b508c91706",
-"edificio":"Edificio A","local_id":"888e5794-d8e6-489d-8270-e4d0208e476f"}
-
-
-/local/edificio/2de4a481-765b-4eab-ae38-98b508c91706/sala
-
-{
-"id":"9055a0d9-0d5f-41d8-9b04-c85008e0dcb9","sala":"Sala de Energia","edificio_id":"2de4a481-765b-4eab-ae38-98b508c91706"}
-
-
-
-/local/edificio/sala/9055a0d9-0d5f-41d8-9b04-c85008e0dcb9/quadros
-
-
-[{"id":"f5436f64-47ea-4d2b-a9d1-26b34799709e","quadro":"Quadro de Energia F","origem_energia":"Empresa 1","tipo_energia":"AC","local_install":"Parede","sala_id":"9055a0d9-0d5f-41d8-9b04-c85008e0dcb9"}]
-
-
-
-
-<h1> Coisas a fazer </h1>
-
-- Descrição de erros nas API's
-- Descrição das API's
-- Diagrama de blocos do funcionamento
-- Database Data Diagrama
-- Comentários Frontend
 
