@@ -74,6 +74,7 @@
 
 
 <h2> frontend </h2>
+<h4> Estrutura da Pasta </h4>
 
 ```txt
 |
@@ -93,7 +94,14 @@
 |       
 ```
 
+<h4> Dependências </h4>
 
+```json
+[
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+]
+```
 
 
 
