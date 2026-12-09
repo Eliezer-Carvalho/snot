@@ -1,7 +1,6 @@
 <h1> Snot </h1>
 
 ![21/10/2026](https://img.shields.io/badge/Data_In%C3%ADcio-21%2F10%2F2026-0078D4?style=plastic&labelColor=F54927&logoColor=white)
-![openpyxl | pyinstaller](https://img.shields.io/badge/Libraries-openpyxl_%7C_pyinstaller-0078D4?style=plastic&labelColor=DAF527)
 
 
 <h2> Overview </h2>
