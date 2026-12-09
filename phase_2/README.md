@@ -19,6 +19,23 @@
 ]
 ```
 
+<h4> Estrutura Base de Dados </h3>
+
+```txt
+
+|
+├── Linhas
+|   ├── Locais
+|       ├── Edificios
+|           ├── Salas
+|               ├── Quadros
+|                   ├── Dispositivos
+|                       ├── Medições
+|
+```
+
+
+
 
 
 <h2> backend </h2>
@@ -33,31 +50,21 @@
 
 <h4> API's </h4>
 
-| API  | Descrição | 
-|-------|-----|
-| /locais | Retornar os <b>Locais</b> existentes na base de dados e as respetivas <b>Linhas</b> |
-| /local/{idLocal}/edificios | Consoante o <b>Local</b> enviado pelo frontend, retorna os <b>Edifícios</b> existentes naquele <b>Local</b>|
-|  
+| API  | Descrição | Método
+|-------|-----|-----|
+| /locais | Retornar os <b>Locais</b> existentes na base de dados e as respetivas <b>Linhas</b> | GET |
+| /local/{idLocal}/edificios | Consoante o <b>Local</b> enviado pelo frontend, retorna os <b>Edifícios</b> existentes nesse <b>Local</b>| GET |
+| /local/edificio/{idEdificio}/salas | Consoante o <b>Edifício</b> enviado pelo frontend, retorna as <b>Salas</b> existentes nesse <b>Edifício</b> | GET |
+| /local/edificio/sala/{idSala}/quadros | Consoante a <b>Sala</b> enviada pelo frontend, retorna os <b>Quadros</b> existentes nessa <b>Sala</b> | GET |
+| /local/edificio/sala/quadro/{idQuadro}/dispositivos | Consoante o <b>Quadro</b> enviado pelo frontend, retorna os <b>Dispositivos</b> existentes nesse <b>Quadro</b> | GET |
+| /local/edificio/sala/quadro/dispositivo/medicoes | Quando o utilizador insere os dados de medições, envia para a tabela <b>Medições</b>| POST |   
 
 
 
 
 
 
-<h3> Estrutura Base de Dados </h3>
 
-```txt
-
-|
-├── Linhas
-|   ├── Locais
-|       ├── Edificios
-|           ├── Salas
-|               ├── Quadros
-|                   ├── Dispositivos
-|                       ├── Medições
-|
-```
 
 Perceber se salas pode ser <b>UNIQUE</b> porque podem haver salas com o mesmo nome em diferentes locais.
 
